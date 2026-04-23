@@ -1,0 +1,19 @@
+.component{
+    font-size: 18px;
+}
+.component:hover{
+    color:#198754;
+}
+.carousel-item img {
+  height: 700px;
+  width: 100%;
+  object-fit: contain;    
+  image-rendering: auto; 
+  margin-bottom:100px ;
+}
+.button{
+    padding: 7px 20px;
+    background-color: black;
+    text-decoration: none;
+    color: white;
+}
