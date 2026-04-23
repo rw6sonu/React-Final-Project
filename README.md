@@ -1,16 +1,98 @@
-# React + Vite
+🔹 1. Project Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a Movie Library Web Application built using React.js and Redux Toolkit.
+The app allows users to:
 
-Currently, two official plugins are available:
+View popular movies
+Search movies
+See detailed movie information
+Login and Logout (basic authentication)
+🔹 2. Technologies Used
+React.js → UI development
+Redux Toolkit → State management
+React Router DOM → Routing
+Bootstrap → Styling & UI
+Axios → API calls
+OMDb API → Movie data
+🔹 3. Project Structure
+src/
+│
+├── app/
+│   └── store.js          → Redux store
+│
+├── features/
+│   ├── movieSlice.js     → Redux logic
+│   └── movieApi.js       → API calls
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── MovieList.jsx
+│   ├── MovieDetails.jsx
+│   ├── Banner.jsx
+│   └── PrivateRoute.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   └── Login.jsx
+│
+├── App.jsx
+└── main.jsx
+🔹 4. Key Features
+🎥 Movie Listing
+Displays movies using API
+Uses Redux to store data
+🔍 Movie Search
+Search bar in Navbar
+Fetches movies dynamically
+📄 Movie Details
+Shows:
+Title
+Poster
+Plot
+Year
+🔐 Authentication
+Simple login using localStorage
+Protected routes using PrivateRoute
+🔓 Logout
+Removes user from localStorage
+Redirects to login
+🎞️ Banner Carousel
+Bootstrap carousel
+Displays movie posters
+🔹 5. Redux Flow
+Component dispatches action
+Action calls API (async thunk)
+Data stored in Redux store
+UI updates automatically
+🔹 6. API Integration
+Used OMDb API
+Fetch:
+Movie list
+Search results
+Movie details
+🔹 7. Routing
+/login → Login page
+/ → Home (protected)
+/movie/:id → Movie details
+🔹 8. UI Design
+Bootstrap components used:
+Navbar
+Cards
+Buttons
+Carousel
+🔹 9. Error & Loading Handling
+Shows loading message while fetching
+Handles API errors
+🔹 10. Final Output
+Fully working movie app
+Clean UI
+Search + Details + Auth working
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+this is the login page
+<img width="568" height="354" alt="image" src="https://github.com/user-attachments/assets/937aeaf9-48a8-47bb-91af-9af3419c18f2" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+this is home page
+<img width="1886" height="911" alt="Screenshot 2026-04-23 152753" src="https://github.com/user-attachments/assets/27fd73f8-2501-4411-8d35-858cdd64cc8b" />
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
